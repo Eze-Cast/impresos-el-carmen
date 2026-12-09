@@ -86,9 +86,10 @@ body.menu-abierto .brand img{filter:brightness(1.4)}
 .footer ul{list-style:none;margin:0;padding:0;display:grid;gap:10px;font-size:.9375rem}
 .footer ul a{transition:color .3s}
 .footer ul a:hover{color:var(--honey)}
-.footer .footer-gigante{max-width:none;margin:70px 0 30px;font-size:clamp(3.2rem,12.5vw,13rem);font-weight:800;letter-spacing:-.07em;line-height:.85;color:transparent;-webkit-text-stroke:1px rgba(233,199,132,.35);white-space:nowrap;user-select:none}
+.footer .footer-gigante{max-width:none;margin:60px 0 26px;font-size:8.6vw;font-weight:800;letter-spacing:-.06em;line-height:.9;color:rgba(233,199,132,.13);white-space:nowrap;user-select:none;text-align:center;overflow:hidden}
 .footer-bottom,.legal-links{display:flex;flex-wrap:wrap;gap:12px 26px;justify-content:space-between;align-items:center;padding-top:22px;border-top:1px solid rgba(245,241,232,.12);font-size:.75rem;color:rgba(245,241,232,.55)}
 .legal-links{justify-content:flex-start;border:0;padding-top:12px}
+.footer-bottom{padding-right:190px}@media(max-width:760px){.footer-bottom{padding-right:80px}}
 .legal-links a:hover,.footer-bottom a:hover{color:var(--honey)}
 /* whatsapp flotante */
 .wa-float{position:fixed;right:22px;bottom:22px;z-index:50;display:flex;align-items:center;gap:10px;height:58px;padding:0 20px 0 18px;border-radius:999px;background:var(--olive);color:var(--paper);font-weight:700;font-size:.875rem;box-shadow:0 14px 30px -10px rgba(35,33,27,.55);transition:transform .5s var(--ease),background .3s,bottom .4s var(--ease);animation:llegar 1s var(--ease) 1.2s both}
