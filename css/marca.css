@@ -1,5 +1,0 @@
-.brand-logo{width:238px;height:auto;display:block}
-.hero-emblem{width:100%;height:auto;object-fit:contain;display:block}
-.closing-logo{width:245px;height:auto;display:block}
-@media(max-width:1000px){.brand-logo{width:215px}}
-@media(max-width:600px){.brand-logo{width:178px}.closing-logo{width:215px}}

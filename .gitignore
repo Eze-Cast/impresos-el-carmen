@@ -10,3 +10,6 @@ tools/
 LEEME.md
 ABRIR-PAGINA.html
 *.code-workspace
+
+.claude/
+_prueba.html
